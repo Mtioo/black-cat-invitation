@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09090d" />
+  <title>HEY, BLACK CAT.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- PASSWORD SCREEN -->
+  <section class="gate" id="gate" aria-label="Password screen">
+    <div class="gate-card">
+      <div class="gate-mark">✦</div>
+      <p class="eyebrow">PRIVATE TRANSMISSION</p>
+      <h1 class="gate-title">A little secret.</h1>
+      <p class="gate-copy">This message is only for you.</p>
+      <form id="password-form" class="password-form">
+        <input id="password-input" type="password" inputmode="numeric" autocomplete="off" placeholder="ENTER THE CODE" aria-label="Password" />
+        <button class="unlock-button" type="submit" id="unlock-button">UNLOCK ↗</button>
+      </form>
+      <p class="hint">Hint: عدد معروف</p>
+      <p class="error" id="password-error" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- MAIN INVITATION -->
+  <main class="page-shell" id="invitation" aria-hidden="true">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="system-toast" id="system-toast" role="status" aria-live="polite"><span class="toast-led"></span><span><strong id="toast-title">SYSTEM MESSAGE</strong><small id="toast-copy">A little something for you.</small></span><b>✦</b></div>
+
+    <!-- FLOATING BACKGROUND DETAILS: edit/remove these symbols in index.html -->
+    <div class="background-details" aria-hidden="true">
+      <span class="bg-detail detail-star detail-one">✦</span>
+      <span class="bg-detail detail-heart detail-two">♡</span>
+      <span class="bg-detail detail-orbit detail-three"></span>
+      <span class="bg-detail detail-diamond detail-four">✧</span>
+      <span class="bg-detail detail-star detail-five">✧</span>
+      <span class="bg-detail detail-heart detail-six">♥</span>
+      <span class="bg-detail detail-orbit detail-seven"></span>
+      <span class="bg-detail detail-diamond detail-eight">✦</span>
+      <span class="bg-detail detail-star detail-nine">⋆</span>
+      <span class="bg-detail detail-cd" aria-hidden="true"></span>
+      <span class="bg-detail detail-chrome-star" aria-hidden="true">✦</span>
+      <span class="bg-detail detail-orb-3d" aria-hidden="true"></span>
+    </div>
+
+    <article class="invite-card" id="invite-card">
+      <div class="topline"><span class="status-dot"></span><span id="kicker">A VERY IMPORTANT MESSAGE</span><span class="serial">NO. 019</span></div>
+      <div class="chrome-rule" aria-hidden="true"><span>✧</span><i></i><span>019</span></div>
+
+      <div class="art-stage" id="art-stage">
+        <div class="cat-click-hint" id="cat-click-hint" aria-hidden="true"><span class="hint-spark">✦</span> CLICK ON THE CAT <span class="hint-heart">♡</span></div>
+        <svg class="cat-art" id="cat-art" viewBox="0 0 240 190" role="button" tabindex="0" aria-pressed="false" aria-label="Pet the black cat">
+          <defs><linearGradient id="catChrome" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#8d96a8"/><stop offset=".62" stop-color="#f7f8ff"/><stop offset="1" stop-color="#555e70"/></linearGradient></defs>
+          <path d="M55 85 43 25 91 57Q120 42 149 57L197 25 185 85Q205 105 198 139Q188 174 120 174Q52 174 42 139Q35 105 55 85Z" fill="#090a10" stroke="url(#catChrome)" stroke-width="4"/>
+          <path d="M65 91Q84 77 103 93M137 93Q156 77 175 91" fill="none" stroke="#aeb8ca" stroke-width="3" stroke-linecap="round"/>
+          <ellipse cx="87" cy="111" rx="8" ry="13" fill="#b9e9ff"/><ellipse cx="153" cy="111" rx="8" ry="13" fill="#b9e9ff"/>
+          <path d="M112 132Q120 140 128 132L120 127Z" fill="#ff9fca"/><path d="M120 139Q110 151 99 143M120 139Q130 151 141 143" fill="none" stroke="#d5d9e4" stroke-width="2" stroke-linecap="round"/>
+          <path d="M87 137 36 129M87 146 35 151M153 137 204 129M153 146 205 151" stroke="#9da8ba" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <div class="sun-art" id="sun-art" aria-hidden="true">☼</div>
+        <span class="spark spark-a">✧</span><span class="spark spark-b">✦</span><span class="spark spark-c">⋆</span>
+        <span class="cat-reaction" id="cat-reaction" aria-hidden="true">♡ purr ♡</span>
+      </div>
+
+      <p class="micro-label" id="micro-label">AN OPEN INVITATION</p>
+      <h1 class="main-title" id="main-title">HEY, BLACK CAT.</h1>
+      <p class="question" id="question">How about we go out this evening?</p>
+      <p class="subline" id="subline">Nothing complicated. Just you and me.</p>
+
+      <div class="actions" id="actions">
+        <span class="arena-label">PICK YOUR ANSWER</span>
+        <button class="yes-button" id="yes-button" type="button">YES, WHY NOT? <span>♡</span></button>
+        <button class="no-button" id="no-button" type="button">NOPE. 😼</button>
+      </div>
+
+      <div class="response" id="response" aria-live="polite">
+        <p class="response-intro" id="response-intro">I had a feeling you'd say yes. ♡</p>
+        <div class="love-notes" id="love-notes">
+          <p>ILY</p>
+          <p>SO!... its goombool</p>
+          <p>♡ Shoombool bala - jigar tala ♡</p>
+          <p>Boos</p>
+        </div>
+
+        <!-- COUNTDOWN: set DATE_COUNTDOWN in script.js to your date -->
+        <section class="countdown-card" id="countdown-card" aria-live="off">
+          <span class="section-kicker">THE WAIT IS ON</span>
+          <p class="countdown-title">Until our little date</p>
+          <div class="countdown-grid">
+            <div><strong id="count-days">--</strong><span>DAYS</span></div>
+            <div><strong id="count-hours">--</strong><span>HOURS</span></div>
+            <div><strong id="count-minutes">--</strong><span>MIN</span></div>
+            <div><strong id="count-seconds">--</strong><span>SEC</span></div>
+          </div>
+          <p class="countdown-hint" id="countdown-hint">A date worth waiting for ♡</p>
+          <div class="date-arrived" id="date-arrived" aria-live="polite">
+            <span class="arrived-star">✦</span>
+            <strong>IT'S DATE TIME.</strong>
+            <span>HAVE THE BEST TIME ♡</span>
+          </div>
+        </section>
+
+        <!-- MEMORY CARD: add assets/our-memory.jpg to show your own photo -->
+        <section class="memory-card" id="memory-card">
+          <div class="memory-photo-wrap camera-frame" id="memory-photo-wrap">
+            <span class="camera-stamp">TDS // MEMORY CARD</span>
+            <img src="assets/our-memory.jpg" alt="Our favorite photo" id="memory-photo" />
+            <span class="photo-placeholder" id="photo-placeholder">YOUR PHOTO GOES HERE ✧</span>
+            <span class="camera-date">FRAME 019 · ♡</span>
+            <span class="camera-flash" aria-hidden="true"></span>
+          </div>
+          <div class="memory-copy">
+            <span class="section-kicker">A MOMENT TO KEEP</span>
+            <p id="memory-caption">Some moments deserve to stay forever.</p>
+            <span class="memory-date" id="memory-date">♡ JUST US ♡</span>
+          </div>
+        </section>
+
+        <!-- GOOMBOOLGAH PICKER: responses are saved in the owner's Tally account. -->
+        <section class="tally-card" id="goomboolgah-picker">
+          <span class="section-kicker">YOUR TURN TO CHOOSE</span>
+          <h2 class="tally-title">PICK OUR GOOMBOOLGAH ♡</h2>
+          <p class="tally-subtitle">Choose what sounds fun. I'll see your answer. ✧</p>
+          <a
+            class="tally-open-button"
+            href="https://tally.so/r/7Xdg5A"
+            target="_blank"
+            rel="noopener noreferrer">
+            PICK OUR GOOMBOOLGAH <span aria-hidden="true">↗</span>
+          </a>
+          <p class="tally-note">Your choices will be sent to me. ♡</p>
+        </section>
+      </div>
+
+      <div class="bottomline"><span id="footer-copy">EXCLUSIVE INVITATION · 001</span><span>MADE WITH ♡</span></div>
+    </article>
+    <div class="floating-note">a tiny bit of magic <span>✧</span></div>
+  </main>
+
+  <div class="hearts-layer" id="hearts-layer" aria-hidden="true"></div>
+  <div class="cursor-sparkles" id="cursor-sparkles" aria-hidden="true"></div>
+
+  <!-- MINI MUSIC PLAYER: add assets/tie-that-binds.mp3 to enable playback -->
+  <aside class="music-player" id="music-player" aria-label="Music player">
+    <div class="player-disc" id="player-disc"><span>♪</span></div>
+    <div class="player-info">
+      <strong id="track-title">TIE THAT BINDS</strong>
+      <span id="track-status">A LITTLE SOUNDTRACK</span>
+      <input id="song-progress" class="song-progress" type="range" min="0" max="100" value="0" aria-label="Song progress" />
+    </div>
+    <button class="player-button" id="player-toggle" type="button" aria-label="Play or pause" title="Play / Pause">▶</button>
+  </aside>
+
+  <audio id="date-song" preload="metadata" src="assets/tie-that-binds.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
